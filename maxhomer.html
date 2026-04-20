@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.25rem;
+            margin-bottom: 3rem;
+            color: var(--text-color);
+        }
+
+        /* Project Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        /* Project Card */
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .project-tags {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #e2e8f0;
+            color: #475569;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .project-description {
+            flex-grow: 1;
+            margin-bottom: 1.5rem;
+            color: #64748b;
+        }
+
+        .project-link {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            background-color: var(--primary-color);
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            text-align: center;
+            transition: background-color 0.2s;
+        }
+
+        .project-link:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--text-color);
+            color: white;
+            margin-top: 4rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Your Name]</h1>
+        <p>Computer Science Student & Software Developer</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="project-tags">
+                    <span class="tag">Virtual Reality</span>
+                    <span class="tag">Game Design</span>
+                    <span class="tag">Accessibility</span>
+                </div>
+                <h3 class="project-title">Wheel-A-Way!</h3>
+                <p class="project-description">
+                    An immersive, empathy-building VR escape room journey. Players explore a neighbor's home, solve environment-driven puzzles, and navigate real-life obstacles from the perspective of a wheelchair user to find a missing passport. The game aims to expose players to accessibility limitations in an interactive, narrative-driven way.
+                </p>
+                <a href="https://wheel-a-way.github.io/" target="_blank" class="project-link">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tags">
+                    <span class="tag">Computer Vision</span>
+                    <span class="tag">Machine Learning</span>
+                    <span class="tag">Python</span>
+                </div>
+                <h3 class="project-title">Computer Vision Models</h3>
+                <p class="project-description">
+                    Developed computer vision algorithms for feature extraction, object detection, and image processing. This project involved processing visual data to automate complex recognition tasks, utilizing modern ML frameworks and libraries to achieve high accuracy and efficiency in real-time environments.
+                </p>
+                <a href="#" class="project-link">View on GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tags">
+                    <span class="tag">OCR</span>
+                    <span class="tag">Data Extraction</span>
+                    <span class="tag">NLP</span>
+                </div>
+                <h3 class="project-title">Intelligent Receipt Parser</h3>
+                <p class="project-description">
+                    Built a receipt parsing engine utilizing Optical Character Recognition (OCR) and text-processing techniques. The tool accurately extracts merchant names, line items, prices, and totals from unstructured receipt images, converting raw image data into structured, actionable JSON data for financial tracking.
+                </p>
+                <a href="#" class="project-link">View on GitHub</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 [Your Name]. All rights reserved.</p>
+        <p>Contact: your.email@example.com | <a style="color: #93c5fd; text-decoration: none;" href="#">LinkedIn</a> | <a style="color: #93c5fd; text-decoration: none;" href="#">GitHub</a></p>
+    </footer>
+
+</body>
+</html>
